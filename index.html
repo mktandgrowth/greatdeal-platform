@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>C2C · property market</title>
-<meta name="description" content="C2C — property market. Comprá y vendé propiedades sin intermediarios. Mercado chileno C2C (de persona a persona) con IA.">
+<meta name="description" content="C2C — property market. Compra y vende propiedades sin intermediarios. Mercado chileno C2C (de persona a persona) con IA.">
 <meta property="og:title" content="C2C · property market">
-<meta property="og:description" content="Comprá y vendé propiedades sin intermediarios. C2C inmobiliario para Chile.">
+<meta property="og:description" content="Compra y vende propiedades sin intermediarios. C2C inmobiliario para Chile.">
 <meta property="og:type" content="website">
 <!-- Sin og:image, un link de C2C compartido por WhatsApp — que es EL canal en
      Chile — sale sin preview y parece spam. 1200x630 es el tamaño que piden
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="es_CL">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="C2C · property market">
-<meta name="twitter:description" content="Comprá y vendé propiedades sin intermediarios. C2C inmobiliario para Chile.">
+<meta name="twitter:description" content="Compra y vende propiedades sin intermediarios. C2C inmobiliario para Chile.">
 <meta name="twitter:image" content="https://c2cprops.com/og.png">
 <meta name="theme-color" content="#0a0a0b">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -529,7 +529,7 @@
     var overlay = document.createElement("div");
     overlay.style.cssText = "position:fixed;inset:0;z-index:999999;background:#0a0a0b;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;font-family:-apple-system,BlinkMacSystemFont,sans-serif;padding:24px;";
     overlay.innerHTML = '<div style="font-size:20px;color:#f5f0e6;font-weight:500;">C2C</div>' +
-      '<div style="font-size:13px;color:#b8b3a7;margin-bottom:6px;">Sitio en preparación — ingresá la clave</div>' +
+      '<div style="font-size:13px;color:#b8b3a7;margin-bottom:6px;">Sitio en preparación — ingresa la clave</div>' +
       '<input id="c2cGatePass" type="password" placeholder="Clave" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(245,240,230,0.2);background:#131316;color:#fff;font-size:15px;width:220px;text-align:center;" />' +
       '<div id="c2cGateErr" style="color:#e57676;font-size:12px;min-height:16px;"></div>' +
       '<button id="c2cGateBtn" style="padding:11px 22px;border-radius:10px;border:none;background:#c9a86a;color:#0a0a0b;font-weight:600;cursor:pointer;">Entrar</button>';
@@ -584,7 +584,7 @@
             <span class="nav-dropdown-item-icon">🎬</span>
             <div>
               <div class="nav-dropdown-item-title">Editor de videos</div>
-              <div class="nav-dropdown-item-desc">Armá tu reel con IA y descargalo</div>
+              <div class="nav-dropdown-item-desc">Arma tu reel con IA y descárgalo</div>
             </div>
           </a>
         </div>
@@ -604,14 +604,14 @@
       <a href="/vender" class="landing-card">
         <span class="landing-card-icon">🏡</span>
         <h2 class="landing-card-title">Quiero publicar</h2>
-        <p class="landing-card-desc">Vendé o arrendá tu propiedad. Subí fotos y videos, generá un reel profesional con IA, tasala con Valentina y publicala — todo en un solo flujo.</p>
+        <p class="landing-card-desc">Vende o arrienda tu propiedad. Sube fotos y videos, genera un reel profesional con IA, tásala con Valentina y publícala — todo en un solo flujo.</p>
         <span class="landing-card-cta">Empezar a publicar</span>
       </a>
 
       <a href="/comprar" class="landing-card">
         <span class="landing-card-icon">🔍</span>
         <h2 class="landing-card-title">Quiero comprar o arrendar</h2>
-        <p class="landing-card-desc">Explorá las propiedades de la comunidad C2C: reels, fotos y chat directo con el vendedor, sin intermediarios.</p>
+        <p class="landing-card-desc">Explora las propiedades de la comunidad C2C: reels, fotos y chat directo con el vendedor, sin intermediarios.</p>
         <span class="landing-card-cta">Explorar el catálogo</span>
       </a>
 
@@ -619,7 +619,7 @@
         <span class="landing-card-badge">Gratis</span>
         <span class="landing-card-icon">💰</span>
         <h2 class="landing-card-title">Tasa tu propiedad</h2>
-        <p class="landing-card-desc">Descubrí el precio real de tu casa o departamento en menos de 2 minutos. Nuestra tasadora IA analiza tu sector y te entrega un valor honesto — sin costo, sin compromiso.</p>
+        <p class="landing-card-desc">Descubre el precio real de tu casa o departamento en menos de 2 minutos. Nuestra tasadora IA analiza tu sector y te entrega un valor honesto — sin costo, sin compromiso.</p>
         <span class="landing-card-cta">Tasar ahora gratis</span>
       </button>
     </div>
@@ -636,7 +636,7 @@
   <div class="lead-modal" onclick="event.stopPropagation()">
     <div class="lead-modal-icon">💰</div>
     <h3 class="lead-modal-title">Tasa tu propiedad gratis</h3>
-    <p class="lead-modal-sub">Dejanos tu contacto y te llevamos con Valentina, nuestra tasadora IA. Sin costo, sin compromiso.</p>
+    <p class="lead-modal-sub">Déjanos tu contacto y te llevamos con Valentina, nuestra tasadora IA. Sin costo, sin compromiso.</p>
 
     <div id="leadError" class="lead-error"></div>
 
@@ -653,7 +653,7 @@
       <button type="button" class="lead-btn lead-btn-secondary" onclick="closeLeadModal()">Después</button>
       <button type="button" id="leadSubmitBtn" class="lead-btn lead-btn-primary" onclick="submitLead()">Entrar al tasador →</button>
     </div>
-    <p class="lead-privacy">Al continuar aceptás que nos contactemos por WhatsApp. Nada de spam, prometido.</p>
+    <p class="lead-privacy">Al continuar aceptas que nos contactemos por WhatsApp. Nada de spam, prometido.</p>
   </div>
 </div>
 
@@ -693,12 +693,12 @@
 
     // Validaciones simples
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      showLeadError('Ingresá un email válido');
+      showLeadError('Ingresa un email válido');
       return;
     }
     var waDigits = wa.replace(/\D/g,'');
     if (waDigits.length < 8) {
-      showLeadError('Ingresá un WhatsApp válido');
+      showLeadError('Ingresa un WhatsApp válido');
       return;
     }
 
@@ -719,7 +719,7 @@
       });
       var j = await r.json();
       if (!r.ok) {
-        showLeadError(j.detail || j.error || 'No pudimos guardar tus datos. Reintentá.');
+        showLeadError(j.detail || j.error || 'No pudimos guardar tus datos. Reintenta.');
         btn.disabled = false;
         btn.textContent = 'Entrar al tasador →';
         return;
@@ -733,7 +733,7 @@
       // Redirigir al tasador con view=vendedor
       window.location.href = '/tasar?view=vendedor&lead=1';
     } catch (err) {
-      showLeadError('Error de conexión — reintentá');
+      showLeadError('Error de conexión — reintenta');
       btn.disabled = false;
       btn.textContent = 'Entrar al tasador →';
     }
